@@ -6,7 +6,7 @@ Update server for the La Casa Issum kitchen terminal.
 
 1. App reads [`latest.json`](https://raw.githubusercontent.com/narmercloud-droid/lacasa-issum-updates/main/latest.json)
 2. If `versionCode` is newer than the installed app, it downloads the APK
-3. Android shows the install screen once (tap Install) â€” no PC/USB needed
+3. Android shows the install screen once (tap Install) Ã¢â‚¬â€ no PC/USB needed
 
 **First time only:** install a **release-signed** build. Debug-signed installs cannot update over a release-signed APK without uninstalling first.
 
@@ -22,7 +22,7 @@ powershell -ExecutionPolicy Bypass -File scripts/publish-update.ps1 -Push
 
 | Field | Value |
 |-------|-------|
-| Version | **1.6.74** (tag `v1.6.74`) |
+| Version | **1.6.75** (tag `v1.6.75`) |
 | Manifest | [latest.json](https://raw.githubusercontent.com/narmercloud-droid/lacasa-issum-updates/main/latest.json) |
 
 Package: `de.lacasa.terminal`
